@@ -1,0 +1,126 @@
+:root {
+  --bg: #f5f5f5;
+  --text: #222;
+  --card: white;
+}
+
+.dark {
+  --bg: #1e1e1e;
+  --text: white;
+  --card: #2d2d2d;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+/* NAVBAR */
+.navbar {
+  background: var(--card);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+#themeToggle {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  padding-top: 30px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid gray;
+}
+
+/* Currency Row */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.currency-box {
+  width: 40%;
+}
+
+.flag {
+  width: 40px;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.flag-select {
+  display: flex;
+  align-items: center;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Swap Button */
+.swap {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* History */
+#historyList {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  list-style: none;
+}
+
+#historyList li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 25px;
+}

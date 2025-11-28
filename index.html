@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://flagsapi.com/">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2>💱 FX Converter</h2>
+    <button id="themeToggle">🌙</button>
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <h1>Real-Time Currency Converter</h1>
+
+    <div class="card">
+
+      <div class="input-group">
+        <label>Amount</label>
+        <input type="number" id="amount" placeholder="Enter amount">
+      </div>
+
+      <div class="row">
+
+        <!-- From Currency -->
+        <div class="currency-box">
+          <label>From</label>
+          <div class="flag-select">
+            <img id="fromFlag" class="flag">
+            <select id="fromCurrency"></select>
+          </div>
+        </div>
+
+        <!-- Swap Button -->
+        <button id="swapBtn" class="swap">⇆</button>
+
+        <!-- To Currency -->
+        <div class="currency-box">
+          <label>To</label>
+          <div class="flag-select">
+            <img id="toFlag" class="flag">
+            <select id="toCurrency"></select>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 id="result">Converted Amount: --</h2>
+    </div>
+
+    <!-- HISTORY -->
+    <h3>Conversion History</h3>
+    <ul id="historyList"></ul>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
